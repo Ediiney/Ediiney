@@ -1,16 +1,85 @@
-## Hi there 👋
+# 👋 Hey, I'm Ediiney
 
-<!--
-**Ediiney/Ediiney** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Software Engineer focused on AI, Automation, SaaS and Growth Products.
 
-Here are some ideas to get you started:
+I build scalable applications using Artificial Intelligence, Web Automation and Modern Web Technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## ⚡ What I'm Building
+
+* 🤖 AI Agents
+* 🧠 SaaS powered by AI
+* 🔍 Lead Generation Systems
+* 🌐 Website Automation Platforms
+* 📈 Growth & Sales Tools
+* 🛠 Developer Tools
+
+---
+
+## 🚀 Main Stack
+
+### Frontend
+
+* Next.js
+* React
+* TailwindCSS
+* TypeScript
+
+### Backend
+
+* Node.js
+* Express
+* Supabase
+* PostgreSQL
+
+### AI & Automation
+
+* OpenAI
+* Puppeteer
+* LangChain
+* Python
+
+### DevOps
+
+* Docker
+* Vercel
+* GitHub Actions
+
+---
+
+## 📌 Featured Projects
+
+### 🤖 AI Lead Hunter
+
+Platform that finds companies with poor websites and automatically generates improved redesigns using AI.
+
+### 🔐 Leak Monitor SaaS
+
+Monitor data leaks, exposed emails and security risks in real time.
+
+### 🧠 AI Sales Agent
+
+AI assistant capable of qualifying leads, sending follow-ups and scheduling meetings automatically.
+
+---
+
+## 📈 Current Focus
+
+* AI Automation
+* SaaS Development
+* Product Design
+* Growth Engineering
+* Business Intelligence
+
+---
+
+## 🌎 Connect With Me
+
+* GitHub: https://github.com/ediiney
+* LinkedIn: Add your LinkedIn
+* Portfolio: Add your website
+
+---
+
+⭐ Building the future with AI and automation.
