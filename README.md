@@ -77,8 +77,8 @@ AI assistant capable of qualifying leads, sending follow-ups and scheduling meet
 ## 🌎 Connect With Me
 
 * GitHub: https://github.com/ediiney
-* LinkedIn: Add your LinkedIn
-* Portfolio: Add your website
+* LinkedIn: linkedin.com/in/edineyandrade
+* Portfolio: https://ediiney.github.io/ediiney-premium-portfolio
 
 ---
 
